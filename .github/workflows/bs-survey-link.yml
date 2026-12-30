@@ -1,0 +1,40 @@
+# Intellectual B/S: comments a survey link on each merged PR (知的B/S診断の依頼).
+# - Does nothing for PRs closed without merging, or opened by bots.
+# - The app URL is the Actions variable BS_APP_URL (Settings → Secrets and variables → Actions → Variables).
+# - The script in .github/bs-survey/ is copied from the Intellectual B/S repository without changes.
+name: Intellectual B/S survey link
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  survey-link:
+    if: github.event.pull_request.merged == true && github.event.pull_request.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: .github/bs-survey/package-lock.json
+
+      - name: Install dependencies
+        working-directory: .github/bs-survey
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Infer and comment on the PR
+        working-directory: .github/bs-survey
+        run: node scripts/survey-link.ts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BS_APP_URL: ${{ vars.BS_APP_URL }}

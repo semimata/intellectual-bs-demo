@@ -1,0 +1,21 @@
+# Inference rules for Intellectual B/S (知的B/S診断の推定ルール).
+# When a PR is merged, the module and the technology candidates are inferred from the changed files
+# and pre-filled on the survey page. Module and technology names are in Japanese to match the app.
+# - Patterns are paths from the repository root. ** matches any depth, * matches within one level.
+# - If a file matches several patterns, the one written first wins.
+# - A PR label module:<name> takes precedence over the paths.
+
+# Changed file path → module (変更ファイルのパス → モジュール名)
+modules:
+  "src/search/**": 注文検索
+  "src/auth/**": 認証
+  "src/payment/**": 決済
+  "src/notification/**": 通知
+
+# Changed file path / extension → technologies (変更ファイルのパス・拡張子 → 技術要素)
+techs:
+  "**/*.sql": SQL
+  "**/*.tsx": React
+  "src/auth/**": 認証・認可
+  "src/payment/**": 外部API連携
+  "src/notification/**": 非同期処理

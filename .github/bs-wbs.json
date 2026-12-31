@@ -1,0 +1,480 @@
+{
+  "tasks": [
+    {
+      "name": "ネットショップ 改修（2026年12月〜2027年3月）",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": false,
+      "plannedStart": null,
+      "plannedEnd": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": null,
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "root",
+      "collapsed": false,
+      "key": "W-1"
+    },
+    {
+      "name": "注文検索",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": false,
+      "plannedStart": null,
+      "plannedEnd": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "root",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "m-注文検索",
+      "collapsed": false,
+      "key": "W-2"
+    },
+    {
+      "name": "認証",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": false,
+      "plannedStart": null,
+      "plannedEnd": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "root",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "m-認証",
+      "collapsed": false,
+      "key": "W-3"
+    },
+    {
+      "name": "決済",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": false,
+      "plannedStart": null,
+      "plannedEnd": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "root",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "m-決済",
+      "collapsed": false,
+      "key": "W-4"
+    },
+    {
+      "name": "通知",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": false,
+      "plannedStart": null,
+      "plannedEnd": null,
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "root",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "m-通知",
+      "collapsed": false,
+      "key": "W-5"
+    },
+    {
+      "name": "注文検索の複合インデックス",
+      "assignee": "demo-suzuki",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-11-29",
+      "plannedEnd": "2026-12-01",
+      "actualStart": "2026-11-29",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-注文検索",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-1",
+      "collapsed": false,
+      "key": "W-6"
+    },
+    {
+      "name": "リフレッシュトークンのローテーション",
+      "assignee": "demo-takahashi",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-01",
+      "plannedEnd": "2026-12-03",
+      "actualStart": "2026-12-01",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-認証",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-2",
+      "collapsed": false,
+      "key": "W-7"
+    },
+    {
+      "name": "決済の冪等性キーの保存",
+      "assignee": "demo-sato",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-03",
+      "plannedEnd": "2026-12-05",
+      "actualStart": "2026-12-03",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-決済",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-3",
+      "collapsed": false,
+      "key": "W-8"
+    },
+    {
+      "name": "通知のデッドレターキュー",
+      "assignee": "demo-tanaka",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-05",
+      "plannedEnd": "2026-12-07",
+      "actualStart": "2026-12-05",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-通知",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-4",
+      "collapsed": false,
+      "key": "W-9"
+    },
+    {
+      "name": "注文検索の絞り込み条件",
+      "assignee": "demo-suzuki",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-07",
+      "plannedEnd": "2026-12-09",
+      "actualStart": "2026-12-07",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-注文検索",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-5",
+      "collapsed": false,
+      "key": "W-10"
+    },
+    {
+      "name": "管理画面のロールガード",
+      "assignee": "demo-takahashi",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-09",
+      "plannedEnd": "2026-12-11",
+      "actualStart": "2026-12-09",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-認証",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-6",
+      "collapsed": false,
+      "key": "W-11"
+    },
+    {
+      "name": "決済Webhookの署名検証",
+      "assignee": "demo-sato",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-11",
+      "plannedEnd": "2026-12-13",
+      "actualStart": "2026-12-11",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-決済",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-7",
+      "collapsed": false,
+      "key": "W-12"
+    },
+    {
+      "name": "発送通知のまとめ送信",
+      "assignee": "demo-tanaka",
+      "effort": 2,
+      "progress": 100,
+      "milestone": false,
+      "plannedStart": "2026-12-13",
+      "plannedEnd": "2026-12-15",
+      "actualStart": "2026-12-13",
+      "actualEnd": "2026-12-30",
+      "parentId": "m-通知",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-8",
+      "collapsed": false,
+      "key": "W-13"
+    },
+    {
+      "name": "注文検索のキーセットページング",
+      "assignee": "demo-suzuki",
+      "effort": 2,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2026-12-14",
+      "plannedEnd": "2026-12-16",
+      "actualStart": "2026-12-14",
+      "actualEnd": null,
+      "parentId": "m-注文検索",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-9",
+      "collapsed": false,
+      "key": "W-14"
+    },
+    {
+      "name": "ログイン失敗の回数制限",
+      "assignee": "demo-takahashi",
+      "effort": 2,
+      "progress": 50,
+      "milestone": false,
+      "plannedStart": "2026-12-16",
+      "plannedEnd": "2026-12-18",
+      "actualStart": "2026-12-16",
+      "actualEnd": null,
+      "parentId": "m-認証",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-10",
+      "collapsed": false,
+      "key": "W-15"
+    },
+    {
+      "name": "返金APIクライアント",
+      "assignee": "demo-sato",
+      "effort": 2,
+      "progress": 80,
+      "milestone": false,
+      "plannedStart": "2026-12-18",
+      "plannedEnd": "2026-12-20",
+      "actualStart": "2026-12-18",
+      "actualEnd": null,
+      "parentId": "m-決済",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-11",
+      "collapsed": false,
+      "key": "W-16"
+    },
+    {
+      "name": "通知設定の画面",
+      "assignee": "demo-tanaka",
+      "effort": 2,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2026-12-20",
+      "plannedEnd": "2026-12-22",
+      "actualStart": "2026-12-20",
+      "actualEnd": null,
+      "parentId": "m-通知",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-12",
+      "collapsed": false,
+      "key": "W-17"
+    },
+    {
+      "name": "月次売上の集計クエリ",
+      "assignee": "demo-suzuki",
+      "effort": 2,
+      "progress": 50,
+      "milestone": false,
+      "plannedStart": "2026-12-22",
+      "plannedEnd": "2026-12-24",
+      "actualStart": "2026-12-22",
+      "actualEnd": null,
+      "parentId": "m-注文検索",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-13",
+      "collapsed": false,
+      "key": "W-18"
+    },
+    {
+      "name": "決済ゲートウェイのサーキットブレーカー",
+      "assignee": "demo-sato",
+      "effort": 2,
+      "progress": 80,
+      "milestone": false,
+      "plannedStart": "2026-12-24",
+      "plannedEnd": "2026-12-26",
+      "actualStart": "2026-12-24",
+      "actualEnd": null,
+      "parentId": "m-決済",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-14",
+      "collapsed": false,
+      "key": "W-19"
+    },
+    {
+      "name": "OAuthログインへのPKCE追加",
+      "assignee": "demo-takahashi",
+      "effort": 2,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2026-12-26",
+      "plannedEnd": "2026-12-28",
+      "actualStart": "2026-12-26",
+      "actualEnd": null,
+      "parentId": "m-認証",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-15",
+      "collapsed": false,
+      "key": "W-20"
+    },
+    {
+      "name": "通知の再送のジッター",
+      "assignee": "demo-tanaka",
+      "effort": 2,
+      "progress": 50,
+      "milestone": false,
+      "plannedStart": "2026-12-28",
+      "plannedEnd": "2026-12-30",
+      "actualStart": "2026-12-28",
+      "actualEnd": null,
+      "parentId": "m-通知",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "pr-16",
+      "collapsed": false,
+      "key": "W-21"
+    },
+    {
+      "name": "注文のCSV出力",
+      "assignee": "demo-suzuki",
+      "effort": 3,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2027-02-15",
+      "plannedEnd": "2027-03-01",
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "m-注文検索",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "f-注文検索",
+      "collapsed": false,
+      "key": "W-22"
+    },
+    {
+      "name": "多要素認証",
+      "assignee": "demo-takahashi",
+      "effort": 3,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2027-02-16",
+      "plannedEnd": "2027-03-03",
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "m-認証",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "f-認証",
+      "collapsed": false,
+      "key": "W-23"
+    },
+    {
+      "name": "部分返金",
+      "assignee": "demo-sato",
+      "effort": 3,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2027-02-17",
+      "plannedEnd": "2027-03-05",
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "m-決済",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "f-決済",
+      "collapsed": false,
+      "key": "W-24"
+    },
+    {
+      "name": "プッシュ通知",
+      "assignee": "demo-tanaka",
+      "effort": 3,
+      "progress": 0,
+      "milestone": false,
+      "plannedStart": "2027-02-18",
+      "plannedEnd": "2027-03-07",
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": "m-通知",
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "f-通知",
+      "collapsed": false,
+      "key": "W-25"
+    },
+    {
+      "name": "次期リリース",
+      "assignee": null,
+      "effort": null,
+      "progress": null,
+      "milestone": true,
+      "plannedStart": "2027-03-15",
+      "plannedEnd": "2027-03-15",
+      "actualStart": null,
+      "actualEnd": null,
+      "parentId": null,
+      "labels": [
+        "ネットショップ"
+      ],
+      "id": "ms-release",
+      "collapsed": false,
+      "key": "W-26"
+    }
+  ],
+  "holidays": [
+    "2027-01-01",
+    "2027-01-11",
+    "2027-02-11",
+    "2027-02-23"
+  ],
+  "keyPrefix": "W",
+  "keySeq": 27
+}

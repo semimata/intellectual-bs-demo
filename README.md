@@ -36,3 +36,5 @@ Intellectual B/S was built for the AWS Amplify your Ideas Competition. See the m
 ## License
 
 [MIT](LICENSE)
+
+<!-- T36 B-02 確認用 --> 

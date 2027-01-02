@@ -12,4 +12,4 @@ WHERE  o.customer_id = $1
   AND  ($3::text IS NULL OR o.status = $3)
 ORDER  BY o.ordered_at DESC
 LIMIT  $4 OFFSET $5;
--- T36: preview の確認用のコメント
+-- T36: preview の確認用のコメント2
